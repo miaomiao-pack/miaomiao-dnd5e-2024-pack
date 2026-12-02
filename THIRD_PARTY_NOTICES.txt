@@ -1,0 +1,30 @@
+Miaomiao D&D 5e 2024 合集包 — 第三方内容署名
+
+本合集包含的第三方游戏文本、译文、规则数据与图像素材，权利归原作者及出版方所有。
+以下列出主要来源及其原始许可；具体条目仍受各自原始许可约束，本项目的 MIT 许可不适用于这些内容。
+
+1. 5e不全书（DND5eChm / DND5e_chm）
+   来源：https://github.com/DND5eChm/DND5e_chm
+   许可：GNU General Public License v3.0
+
+2. SRD 5.2 中文整理（SRD5.2Chm）
+   许可：Creative Commons Attribution 4.0 International
+
+3. HJSmile/classpack
+   来源：https://github.com/HJSmile/classpack
+   许可：遵循原仓库的许可与署名声明
+
+4. zzz_mod_chn（Memorize-Remix/fvtt_mod_chn）
+   来源：https://github.com/Memorize-Remix/fvtt_mod_chn
+   许可：遵循原仓库的许可与署名声明
+
+5. Foundry VTT dnd5e 系统 SRD 数据
+   许可：Creative Commons Attribution 4.0 International
+
+6. Game-Icons.net 图标作者
+   来源：https://game-icons.net
+   许可：Creative Commons Attribution 3.0 Unported
+   逐文件署名见 notices/game-icons.md。
+
+如权利人认为本合集收录的内容侵犯其合法权益，请通过项目仓库的 Issue 联系我们；
+我们会在核实后采取删除、替换或停止分发等措施。

@@ -1,0 +1,715 @@
+# 图像素材 — game-icons 署名
+
+License evidence for every included asset. This file is the
+asset attribution record for the built `miaomiao-dnd5e-2024-pack`, shipped under
+`notices/`; it does not depend on any other package at runtime.
+
+- Collection: [game-icons.net](https://game-icons.net), license
+  [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- SVG bytes are copied unchanged from a pinned source snapshot and re-verified by SHA-256 before packaging.
+- `tokens/*.webp` files are lossless 256×256 rasterizations (headless Chrome render → ffmpeg
+  `libwebp -lossless 1`) of the listed source SVG; they are derivatives and keep the source
+  icon's author, license and attribution.
+- Authors and source author identifiers: Carl Olsen, Delapouite, Lorc, andymeneely,
+  caro-asercion, cathelineau, darkzaitzev, faithtoken, felbrigg, heavenly-dog, sbed,
+  seregacthtuf, skoll, willdabeast, zajkonur, zeromancer.
+
+## Per-file attribution
+
+- `game-icons/carl-olsen/flame.svg` — Carl Olsen — <https://game-icons.net/1x1/carl-olsen/flame.html> — CC-BY-3.0
+- `game-icons/delapouite/cave-entrance.svg` — Delapouite — <https://game-icons.net/1x1/delapouite/cave-entrance.html> — CC-BY-3.0
+- `game-icons/lorc/aura.svg` — Lorc — <https://game-icons.net/1x1/lorc/aura.html> — CC-BY-3.0
+- `game-icons/lorc/bat-wing.svg` — Lorc — <https://game-icons.net/1x1/lorc/bat-wing.html> — CC-BY-3.0
+- `game-icons/lorc/beast-eye.svg` — Lorc — <https://game-icons.net/1x1/lorc/beast-eye.html> — CC-BY-3.0
+- `game-icons/lorc/bolt-eye.svg` — Lorc — <https://game-icons.net/1x1/lorc/bolt-eye.html> — CC-BY-3.0
+- `game-icons/lorc/claw-slashes.svg` — Lorc — <https://game-icons.net/1x1/lorc/claw-slashes.html> — CC-BY-3.0
+- `game-icons/lorc/crossed-slashes.svg` — Lorc — <https://game-icons.net/1x1/lorc/crossed-slashes.html> — CC-BY-3.0
+- `game-icons/lorc/hourglass.svg` — Lorc — <https://game-icons.net/1x1/lorc/hourglass.html> — CC-BY-3.0
+- `game-icons/lorc/magic-portal.svg` — Lorc — <https://game-icons.net/1x1/lorc/magic-portal.html> — CC-BY-3.0
+- `game-icons/lorc/silence.svg` — Lorc — <https://game-icons.net/1x1/lorc/silence.html> — CC-BY-3.0
+- `tokens/bat.webp` — Lorc (derivative of `game-icons/lorc/bat-wing.svg`) — <https://game-icons.net/1x1/lorc/bat-wing.html> — CC-BY-3.0
+- `tokens/beholder.webp` — Lorc (derivative of `game-icons/lorc/beast-eye.svg`) — <https://game-icons.net/1x1/lorc/beast-eye.html> — CC-BY-3.0
+
+Collection attribution: Icons by Carl Olsen, Delapouite and Lorc at
+[game-icons.net](https://game-icons.net), licensed
+[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+## M1 additional curated icons
+
+- `game-icons/cathelineau/tree-face.svg` — cathelineau, CC-BY-3.0, https://game-icons.net/1x1/cathelineau/tree-face.html
+- `game-icons/delapouite/bear-head.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/bear-head.html
+- `game-icons/delapouite/brain-leak.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/brain-leak.html
+- `game-icons/delapouite/cooking-pot.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/cooking-pot.html
+- `game-icons/delapouite/enrage.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/enrage.html
+- `game-icons/delapouite/fire-spell-cast.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/fire-spell-cast.html
+- `game-icons/delapouite/healing-shield.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/healing-shield.html
+- `game-icons/delapouite/healing.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/healing.html
+- `game-icons/delapouite/heart-shield.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/heart-shield.html
+- `game-icons/delapouite/imperial-crown.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/imperial-crown.html
+- `game-icons/delapouite/invisible.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/invisible.html
+- `game-icons/delapouite/knocked-out-stars.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/knocked-out-stars.html
+- `game-icons/delapouite/quiver.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/quiver.html
+- `game-icons/delapouite/rock-golem.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/rock-golem.html
+- `game-icons/delapouite/rolling-dices.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/rolling-dices.html
+- `game-icons/lorc/angel-wings.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/angel-wings.html
+- `game-icons/lorc/arcing-bolt.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/arcing-bolt.html
+- `game-icons/lorc/arrow-cluster.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/arrow-cluster.html
+- `game-icons/lorc/arrow-flights.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/arrow-flights.html
+- `game-icons/lorc/brainstorm.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/brainstorm.html
+- `game-icons/lorc/charged-arrow.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/charged-arrow.html
+- `game-icons/lorc/charm.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/charm.html
+- `game-icons/lorc/clover.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/clover.html
+- `game-icons/lorc/coffin.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/coffin.html
+- `game-icons/lorc/concentric-crescents.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/concentric-crescents.html
+- `game-icons/lorc/cross-flare.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/cross-flare.html
+- `game-icons/lorc/crown.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crown.html
+- `game-icons/lorc/daemon-skull.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/daemon-skull.html
+- `game-icons/lorc/direwolf.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/direwolf.html
+- `game-icons/lorc/eagle-emblem.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/eagle-emblem.html
+- `game-icons/lorc/fairy.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fairy.html
+- `game-icons/lorc/ice-shield.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ice-shield.html
+- `game-icons/lorc/impact-point.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/impact-point.html
+- `game-icons/lorc/imprisoned.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/imprisoned.html
+- `game-icons/lorc/lightning-shout.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/lightning-shout.html
+- `game-icons/lorc/lightning-storm.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/lightning-storm.html
+- `game-icons/lorc/missile-swarm.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/missile-swarm.html
+- `game-icons/lorc/moon.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/moon.html
+- `game-icons/lorc/paw-print.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/paw-print.html
+- `game-icons/lorc/ringing-bell.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ringing-bell.html
+- `game-icons/lorc/rune-sword.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/rune-sword.html
+- `game-icons/lorc/slashed-shield.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/slashed-shield.html
+- `game-icons/lorc/smoking-orb.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/smoking-orb.html
+- `game-icons/lorc/sparkling-sabre.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sparkling-sabre.html
+- `game-icons/lorc/spiked-halo.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spiked-halo.html
+- `game-icons/lorc/spinning-blades.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spinning-blades.html
+- `game-icons/lorc/suckered-tentacle.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/suckered-tentacle.html
+- `game-icons/lorc/sun-radiations.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sun-radiations.html
+- `game-icons/lorc/sword-spin.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sword-spin.html
+- `game-icons/lorc/telepathy.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/telepathy.html
+- `game-icons/lorc/terror.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/terror.html
+- `game-icons/lorc/thorned-arrow.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/thorned-arrow.html
+- `game-icons/lorc/thunder-blade.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/thunder-blade.html
+- `game-icons/lorc/vine-whip.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/vine-whip.html
+- `game-icons/lorc/vortex.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/vortex.html
+- `game-icons/lorc/wolf-howl.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wolf-howl.html
+- `game-icons/sbed/duel.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/duel.html
+- `game-icons/skoll/raise-skeleton.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/raise-skeleton.html
+
+## M2 additional curated icons
+
+- `game-icons/delapouite/devil-mask.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/devil-mask.html
+- `game-icons/lorc/haunting.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/haunting.html
+- `game-icons/lorc/acid-blob.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/acid-blob.html
+- `game-icons/delapouite/cavalry.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/cavalry.html
+- `game-icons/lorc/third-eye.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/third-eye.html
+- `game-icons/lorc/frog.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/frog.html
+- `game-icons/lorc/ifrit.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ifrit.html
+- `game-icons/darkzaitzev/hooded-figure.svg` — darkzaitzev, CC-BY-3.0, https://game-icons.net/1x1/darkzaitzev/hooded-figure.html
+- `game-icons/lorc/mushroom.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/mushroom.html
+- `game-icons/lorc/visored-helm.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/visored-helm.html
+- `game-icons/lorc/werewolf.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/werewolf.html
+- `game-icons/lorc/brain-stem.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/brain-stem.html
+- `game-icons/lorc/bird-mask.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/bird-mask.html
+- `game-icons/lorc/sea-dragon.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sea-dragon.html
+- `game-icons/delapouite/horned-reptile.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/horned-reptile.html
+- `game-icons/lorc/wasp-sting.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wasp-sting.html
+- `game-icons/lorc/robot-golem.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/robot-golem.html
+- `game-icons/delapouite/mushrooms-cluster.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/mushrooms-cluster.html
+- `game-icons/lorc/drama-masks.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/drama-masks.html
+- `game-icons/delapouite/fairy.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/fairy.html
+- `game-icons/lorc/dragon-spiral.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/dragon-spiral.html
+- `game-icons/lorc/dragon-head.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/dragon-head.html
+- `game-icons/delapouite/skeletal-hand.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/skeletal-hand.html
+- `game-icons/lorc/angular-spider.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/angular-spider.html
+- `game-icons/delapouite/vampire-cape.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/vampire-cape.html
+- `game-icons/lorc/ouroboros.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ouroboros.html
+- `game-icons/lorc/witch-flight.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/witch-flight.html
+- `game-icons/delapouite/fly.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/fly.html
+- `game-icons/delapouite/giant.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/giant.html
+- `game-icons/lorc/gaze.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/gaze.html
+- `game-icons/lorc/burning-eye.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/burning-eye.html
+- `game-icons/lorc/candle-skull.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/candle-skull.html
+- `game-icons/delapouite/shambling-zombie.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/shambling-zombie.html
+- `game-icons/skoll/raise-zombie.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/raise-zombie.html
+- `game-icons/delapouite/monk-face.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/monk-face.html
+- `game-icons/lorc/meditation.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/meditation.html
+- `game-icons/delapouite/orc-head.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/orc-head.html
+- `game-icons/lorc/curled-tentacle.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/curled-tentacle.html
+- `game-icons/lorc/brain.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/brain.html
+- `game-icons/delapouite/spell-book.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/spell-book.html
+- `game-icons/lorc/robe.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/robe.html
+- `game-icons/lorc/spiral-tentacle.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spiral-tentacle.html
+- `game-icons/lorc/triorb.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/triorb.html
+- `game-icons/lorc/clockwork.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/clockwork.html
+- `game-icons/lorc/thorny-vine.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/thorny-vine.html
+- `game-icons/lorc/lyre.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/lyre.html
+- `game-icons/delapouite/black-knight-helm.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/black-knight-helm.html
+- `game-icons/lorc/fire-breath.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fire-breath.html
+- `game-icons/delapouite/steam.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/steam.html
+- `game-icons/darkzaitzev/smoke-bomb.svg` — darkzaitzev, CC-BY-3.0, https://game-icons.net/1x1/darkzaitzev/smoke-bomb.html
+- `game-icons/delapouite/meeple-army.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/meeple-army.html
+- `game-icons/lorc/icicles-aura.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/icicles-aura.html
+- `game-icons/delapouite/warlock-hood.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/warlock-hood.html
+- `game-icons/delapouite/sun-priest.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/sun-priest.html
+- `game-icons/lorc/holy-symbol.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/holy-symbol.html
+- `game-icons/lorc/fanged-skull.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fanged-skull.html
+- `game-icons/sbed/death-skull.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/death-skull.html
+- `game-icons/delapouite/soul.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/soul.html
+- `game-icons/skoll/skeleton.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/skeleton.html
+- `game-icons/lorc/flame-claws.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/flame-claws.html
+- `game-icons/lorc/raven.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/raven.html
+- `game-icons/delapouite/claws.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/claws.html
+- `game-icons/lorc/horned-skull.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/horned-skull.html
+- `game-icons/delapouite/tree-roots.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/tree-roots.html
+- `game-icons/lorc/wolf-head.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wolf-head.html
+- `game-icons/delapouite/fog.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/fog.html
+- `game-icons/delapouite/purple-tentacle.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/purple-tentacle.html
+- `game-icons/sbed/poison-cloud.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/poison-cloud.html
+- `game-icons/delapouite/carnival-mask.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/carnival-mask.html
+- `game-icons/lorc/ghost.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ghost.html
+- `game-icons/lorc/steel-claws.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/steel-claws.html
+- `game-icons/lorc/stag-head.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/stag-head.html
+- `game-icons/delapouite/all-seeing-eye.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/all-seeing-eye.html
+- `game-icons/delapouite/ants.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/ants.html
+- `game-icons/lorc/metal-scales.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/metal-scales.html
+- `game-icons/lorc/spider-web.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spider-web.html
+- `game-icons/sbed/poison.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/poison.html
+- `game-icons/delapouite/metal-golem-head.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/metal-golem-head.html
+- `game-icons/delapouite/kraken-tentacle.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/kraken-tentacle.html
+- `game-icons/delapouite/graveyard.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/graveyard.html
+- `game-icons/lorc/guarded-tower.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/guarded-tower.html
+- `game-icons/lorc/gears.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/gears.html
+- `game-icons/delapouite/throne-king.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/throne-king.html
+- `game-icons/lorc/owl.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/owl.html
+- `game-icons/delapouite/floating-ghost.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/floating-ghost.html
+- `game-icons/lorc/puppet.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/puppet.html
+- `game-icons/delapouite/secret-book.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/secret-book.html
+- `game-icons/lorc/feathered-wing.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/feathered-wing.html
+- `game-icons/delapouite/totem.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/totem.html
+- `game-icons/darkzaitzev/hooded-assassin.svg` — darkzaitzev, CC-BY-3.0, https://game-icons.net/1x1/darkzaitzev/hooded-assassin.html
+- `game-icons/delapouite/robber-mask.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/robber-mask.html
+- `game-icons/delapouite/boulder-dash.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/boulder-dash.html
+- `game-icons/lorc/evil-hand.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/evil-hand.html
+- `game-icons/lorc/cat.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/cat.html
+- `game-icons/faithtoken/dragon-head.svg` — faithtoken, CC-BY-3.0, https://game-icons.net/1x1/faithtoken/dragon-head.html
+- `game-icons/delapouite/fairy-wings.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/fairy-wings.html
+- `game-icons/lorc/magic-swirl.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/magic-swirl.html
+- `game-icons/lorc/spiked-armor.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spiked-armor.html
+- `game-icons/lorc/breastplate.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/breastplate.html
+- `game-icons/lorc/snail.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/snail.html
+- `game-icons/lorc/water-bolt.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/water-bolt.html
+- `game-icons/lorc/big-wave.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/big-wave.html
+- `game-icons/lorc/cog.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/cog.html
+- `game-icons/delapouite/war-axe.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/war-axe.html
+- `game-icons/lorc/crystal-cluster.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crystal-cluster.html
+- `game-icons/lorc/rock.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/rock.html
+- `game-icons/lorc/barbed-spear.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/barbed-spear.html
+- `game-icons/delapouite/archer.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/archer.html
+- `game-icons/lorc/arrow-scope.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/arrow-scope.html
+- `game-icons/delapouite/spiky-wing.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/spiky-wing.html
+- `game-icons/delapouite/invisible-face.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/invisible-face.html
+- `game-icons/delapouite/warlock-eye.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/warlock-eye.html
+- `game-icons/delapouite/knight-banner.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/knight-banner.html
+- `game-icons/lorc/crossed-swords.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crossed-swords.html
+- `game-icons/delapouite/ceremonial-mask.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/ceremonial-mask.html
+- `game-icons/lorc/wave-crest.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wave-crest.html
+- `game-icons/delapouite/pirate-hat.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/pirate-hat.html
+- `game-icons/lorc/shadow-grasp.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/shadow-grasp.html
+- `game-icons/lorc/rogue.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/rogue.html
+- `game-icons/lorc/groundbreaker.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/groundbreaker.html
+
+<!-- m2-token-derivatives:start generated by the collection build pipeline; edits inside this block are overwritten -->
+## Token derivatives (256×256 lossless WebP)
+
+Each token below is a lossless 256×256 rasterization of the named Game-Icons SVG, drawn on a
+transparent canvas by the collection build pipeline (headless Chrome render → ffmpeg
+`libwebp -lossless 1`). Tokens keep the source icon's author, license and attribution; the source
+SVG ships unchanged alongside them.
+
+- `tokens/aarakocra-aeromancer.webp` — lorc (derivative of `game-icons/lorc/eagle-emblem.svg`) — <https://game-icons.net/1x1/lorc/eagle-emblem.html> — CC-BY-3.0
+- `tokens/aarakocra-skirmisher.webp` — lorc (derivative of `game-icons/lorc/bird-mask.svg`) — <https://game-icons.net/1x1/lorc/bird-mask.html> — CC-BY-3.0
+- `tokens/aberrant-cultist.webp` — delapouite (derivative of `game-icons/delapouite/warlock-hood.svg`) — <https://game-icons.net/1x1/delapouite/warlock-hood.html> — CC-BY-3.0
+- `tokens/abominable-yeti.webp` — delapouite (derivative of `game-icons/delapouite/bear-head.svg`) — <https://game-icons.net/1x1/delapouite/bear-head.html> — CC-BY-3.0
+- `tokens/animal-lord.webp` — lorc (derivative of `game-icons/lorc/stag-head.svg`) — <https://game-icons.net/1x1/lorc/stag-head.html> — CC-BY-3.0
+- `tokens/animated-broom.webp` — lorc (derivative of `game-icons/lorc/witch-flight.svg`) — <https://game-icons.net/1x1/lorc/witch-flight.html> — CC-BY-3.0
+- `tokens/arcanaloth.webp` — delapouite (derivative of `game-icons/delapouite/devil-mask.svg`) — <https://game-icons.net/1x1/delapouite/devil-mask.html> — CC-BY-3.0
+- `tokens/arch-hag.webp` — lorc (derivative of `game-icons/lorc/witch-flight.svg`) — <https://game-icons.net/1x1/lorc/witch-flight.html> — CC-BY-3.0
+- `tokens/archpriest.webp` — lorc (derivative of `game-icons/lorc/holy-symbol.svg`) — <https://game-icons.net/1x1/lorc/holy-symbol.html> — CC-BY-3.0
+- `tokens/azer-pyromancer.webp` — lorc (derivative of `game-icons/lorc/ifrit.svg`) — <https://game-icons.net/1x1/lorc/ifrit.html> — CC-BY-3.0
+- `tokens/bandit-crime-lord.webp` — delapouite (derivative of `game-icons/delapouite/robber-mask.svg`) — <https://game-icons.net/1x1/delapouite/robber-mask.html> — CC-BY-3.0
+- `tokens/bandit-deceiver.webp` — darkzaitzev (derivative of `game-icons/darkzaitzev/hooded-assassin.svg`) — <https://game-icons.net/1x1/darkzaitzev/hooded-assassin.html> — CC-BY-3.0
+- `tokens/banshee.webp` — lorc (derivative of `game-icons/lorc/haunting.svg`) — <https://game-icons.net/1x1/lorc/haunting.html> — CC-BY-3.0
+- `tokens/barlgura.webp` — lorc (derivative of `game-icons/lorc/daemon-skull.svg`) — <https://game-icons.net/1x1/lorc/daemon-skull.html> — CC-BY-3.0
+- `tokens/bat.webp` — Lorc (derivative of `game-icons/lorc/bat-wing.svg`) — <https://game-icons.net/1x1/lorc/bat-wing.html> — CC-BY-3.0
+- `tokens/beholder-zombie.webp` — lorc (derivative of `game-icons/lorc/third-eye.svg`) — <https://game-icons.net/1x1/lorc/third-eye.html> — CC-BY-3.0
+- `tokens/beholder.webp` — Lorc (derivative of `game-icons/lorc/beast-eye.svg`) — <https://game-icons.net/1x1/lorc/beast-eye.html> — CC-BY-3.0
+- `tokens/berserker-commander.webp` — delapouite (derivative of `game-icons/delapouite/enrage.svg`) — <https://game-icons.net/1x1/delapouite/enrage.html> — CC-BY-3.0
+- `tokens/blob-of-annihilation.webp` — lorc (derivative of `game-icons/lorc/acid-blob.svg`) — <https://game-icons.net/1x1/lorc/acid-blob.html> — CC-BY-3.0
+- `tokens/blue-slaad.webp` — lorc (derivative of `game-icons/lorc/frog.svg`) — <https://game-icons.net/1x1/lorc/frog.html> — CC-BY-3.0
+- `tokens/bone-naga.webp` — lorc (derivative of `game-icons/lorc/fanged-skull.svg`) — <https://game-icons.net/1x1/lorc/fanged-skull.html> — CC-BY-3.0
+- `tokens/brazen-gorgon.webp` — delapouite (derivative of `game-icons/delapouite/metal-golem-head.svg`) — <https://game-icons.net/1x1/delapouite/metal-golem-head.html> — CC-BY-3.0
+- `tokens/bulette-pup.webp` — delapouite (derivative of `game-icons/delapouite/boulder-dash.svg`) — <https://game-icons.net/1x1/delapouite/boulder-dash.html> — CC-BY-3.0
+- `tokens/cambion.webp` — lorc (derivative of `game-icons/lorc/ifrit.svg`) — <https://game-icons.net/1x1/lorc/ifrit.html> — CC-BY-3.0
+- `tokens/centaur-warden.webp` — delapouite (derivative of `game-icons/delapouite/cavalry.svg`) — <https://game-icons.net/1x1/delapouite/cavalry.html> — CC-BY-3.0
+- `tokens/chasme.webp` — delapouite (derivative of `game-icons/delapouite/fly.svg`) — <https://game-icons.net/1x1/delapouite/fly.html> — CC-BY-3.0
+- `tokens/cockatrice-regent.webp` — lorc (derivative of `game-icons/lorc/eagle-emblem.svg`) — <https://game-icons.net/1x1/lorc/eagle-emblem.html> — CC-BY-3.0
+- `tokens/colossus.webp` — delapouite (derivative of `game-icons/delapouite/rock-golem.svg`) — <https://game-icons.net/1x1/delapouite/rock-golem.html> — CC-BY-3.0
+- `tokens/crawling-claw.webp` — lorc (derivative of `game-icons/lorc/evil-hand.svg`) — <https://game-icons.net/1x1/lorc/evil-hand.html> — CC-BY-3.0
+- `tokens/cultist-hierophant.webp` — delapouite (derivative of `game-icons/delapouite/warlock-hood.svg`) — <https://game-icons.net/1x1/delapouite/warlock-hood.html> — CC-BY-3.0
+- `tokens/cyclops-oracle.webp` — lorc (derivative of `game-icons/lorc/third-eye.svg`) — <https://game-icons.net/1x1/lorc/third-eye.html> — CC-BY-3.0
+- `tokens/cyclops-sentry.webp` — delapouite (derivative of `game-icons/delapouite/giant.svg`) — <https://game-icons.net/1x1/delapouite/giant.html> — CC-BY-3.0
+- `tokens/dao.webp` — delapouite (derivative of `game-icons/delapouite/rock-golem.svg`) — <https://game-icons.net/1x1/delapouite/rock-golem.html> — CC-BY-3.0
+- `tokens/death-cultist.webp` — darkzaitzev (derivative of `game-icons/darkzaitzev/hooded-figure.svg`) — <https://game-icons.net/1x1/darkzaitzev/hooded-figure.html> — CC-BY-3.0
+- `tokens/death-knight-aspirant.webp` — lorc (derivative of `game-icons/lorc/horned-skull.svg`) — <https://game-icons.net/1x1/lorc/horned-skull.html> — CC-BY-3.0
+- `tokens/death-knight.webp` — delapouite (derivative of `game-icons/delapouite/black-knight-helm.svg`) — <https://game-icons.net/1x1/delapouite/black-knight-helm.html> — CC-BY-3.0
+- `tokens/death-slaad.webp` — lorc (derivative of `game-icons/lorc/frog.svg`) — <https://game-icons.net/1x1/lorc/frog.html> — CC-BY-3.0
+- `tokens/death-tyrant.webp` — lorc (derivative of `game-icons/lorc/burning-eye.svg`) — <https://game-icons.net/1x1/lorc/burning-eye.html> — CC-BY-3.0
+- `tokens/demilich.webp` — sbed (derivative of `game-icons/sbed/death-skull.svg`) — <https://game-icons.net/1x1/sbed/death-skull.html> — CC-BY-3.0
+- `tokens/dire-worg.webp` — lorc (derivative of `game-icons/lorc/direwolf.svg`) — <https://game-icons.net/1x1/lorc/direwolf.html> — CC-BY-3.0
+- `tokens/displacer-beast.webp` — lorc (derivative of `game-icons/lorc/curled-tentacle.svg`) — <https://game-icons.net/1x1/lorc/curled-tentacle.html> — CC-BY-3.0
+- `tokens/dracolich.webp` — faithtoken (derivative of `game-icons/faithtoken/dragon-head.svg`) — <https://game-icons.net/1x1/faithtoken/dragon-head.html> — CC-BY-3.0
+- `tokens/elemental-cataclysm.webp` — lorc (derivative of `game-icons/lorc/ifrit.svg`) — <https://game-icons.net/1x1/lorc/ifrit.html> — CC-BY-3.0
+- `tokens/elemental-cultist.webp` — darkzaitzev (derivative of `game-icons/darkzaitzev/hooded-figure.svg`) — <https://game-icons.net/1x1/darkzaitzev/hooded-figure.html> — CC-BY-3.0
+- `tokens/empyrean-iota.webp` — delapouite (derivative of `game-icons/delapouite/soul.svg`) — <https://game-icons.net/1x1/delapouite/soul.html> — CC-BY-3.0
+- `tokens/empyrean.webp` — lorc (derivative of `game-icons/lorc/angel-wings.svg`) — <https://game-icons.net/1x1/lorc/angel-wings.html> — CC-BY-3.0
+- `tokens/faerie-dragon-adult.webp` — delapouite (derivative of `game-icons/delapouite/fairy-wings.svg`) — <https://game-icons.net/1x1/delapouite/fairy-wings.html> — CC-BY-3.0
+- `tokens/faerie-dragon-youth.webp` — delapouite (derivative of `game-icons/delapouite/fairy.svg`) — <https://game-icons.net/1x1/delapouite/fairy.html> — CC-BY-3.0
+- `tokens/fiend-cultist.webp` — darkzaitzev (derivative of `game-icons/darkzaitzev/hooded-figure.svg`) — <https://game-icons.net/1x1/darkzaitzev/hooded-figure.html> — CC-BY-3.0
+- `tokens/flameskull.webp` — lorc (derivative of `game-icons/lorc/candle-skull.svg`) — <https://game-icons.net/1x1/lorc/candle-skull.html> — CC-BY-3.0
+- `tokens/flaming-skeleton.webp` — lorc (derivative of `game-icons/lorc/flame-claws.svg`) — <https://game-icons.net/1x1/lorc/flame-claws.html> — CC-BY-3.0
+- `tokens/flumph.webp` — delapouite (derivative of `game-icons/delapouite/purple-tentacle.svg`) — <https://game-icons.net/1x1/delapouite/purple-tentacle.html> — CC-BY-3.0
+- `tokens/fomorian.webp` — lorc (derivative of `game-icons/lorc/third-eye.svg`) — <https://game-icons.net/1x1/lorc/third-eye.html> — CC-BY-3.0
+- `tokens/galeb-duhr.webp` — delapouite (derivative of `game-icons/delapouite/rock-golem.svg`) — <https://game-icons.net/1x1/delapouite/rock-golem.html> — CC-BY-3.0
+- `tokens/gas-spore-fungus.webp` — lorc (derivative of `game-icons/lorc/mushroom.svg`) — <https://game-icons.net/1x1/lorc/mushroom.html> — CC-BY-3.0
+- `tokens/ghast-gravecaller.webp` — skoll (derivative of `game-icons/skoll/raise-zombie.svg`) — <https://game-icons.net/1x1/skoll/raise-zombie.html> — CC-BY-3.0
+- `tokens/giant-axe-beak.webp` — delapouite (derivative of `game-icons/delapouite/claws.svg`) — <https://game-icons.net/1x1/delapouite/claws.html> — CC-BY-3.0
+- `tokens/giant-squid.webp` — delapouite (derivative of `game-icons/delapouite/kraken-tentacle.svg`) — <https://game-icons.net/1x1/delapouite/kraken-tentacle.html> — CC-BY-3.0
+- `tokens/githyanki-dracomancer.webp` — delapouite (derivative of `game-icons/delapouite/warlock-hood.svg`) — <https://game-icons.net/1x1/delapouite/warlock-hood.html> — CC-BY-3.0
+- `tokens/githyanki-knight.webp` — lorc (derivative of `game-icons/lorc/visored-helm.svg`) — <https://game-icons.net/1x1/lorc/visored-helm.html> — CC-BY-3.0
+- `tokens/githyanki-warrior.webp` — lorc (derivative of `game-icons/lorc/visored-helm.svg`) — <https://game-icons.net/1x1/lorc/visored-helm.html> — CC-BY-3.0
+- `tokens/githzerai-monk.webp` — lorc (derivative of `game-icons/lorc/meditation.svg`) — <https://game-icons.net/1x1/lorc/meditation.html> — CC-BY-3.0
+- `tokens/githzerai-psion.webp` — lorc (derivative of `game-icons/lorc/meditation.svg`) — <https://game-icons.net/1x1/lorc/meditation.html> — CC-BY-3.0
+- `tokens/githzerai-zerth.webp` — lorc (derivative of `game-icons/lorc/meditation.svg`) — <https://game-icons.net/1x1/lorc/meditation.html> — CC-BY-3.0
+- `tokens/gnoll-demoniac.webp` — delapouite (derivative of `game-icons/delapouite/devil-mask.svg`) — <https://game-icons.net/1x1/delapouite/devil-mask.html> — CC-BY-3.0
+- `tokens/gnoll-fang-of-yeenoghu.webp` — lorc (derivative of `game-icons/lorc/werewolf.svg`) — <https://game-icons.net/1x1/lorc/werewolf.html> — CC-BY-3.0
+- `tokens/gnoll-pack-lord.webp` — lorc (derivative of `game-icons/lorc/werewolf.svg`) — <https://game-icons.net/1x1/lorc/werewolf.html> — CC-BY-3.0
+- `tokens/goblin-hexer.webp` — delapouite (derivative of `game-icons/delapouite/orc-head.svg`) — <https://game-icons.net/1x1/delapouite/orc-head.html> — CC-BY-3.0
+- `tokens/goristro.webp` — lorc (derivative of `game-icons/lorc/horned-skull.svg`) — <https://game-icons.net/1x1/lorc/horned-skull.html> — CC-BY-3.0
+- `tokens/graveyard-revenant.webp` — skoll (derivative of `game-icons/skoll/raise-zombie.svg`) — <https://game-icons.net/1x1/skoll/raise-zombie.html> — CC-BY-3.0
+- `tokens/gray-slaad.webp` — lorc (derivative of `game-icons/lorc/magic-swirl.svg`) — <https://game-icons.net/1x1/lorc/magic-swirl.html> — CC-BY-3.0
+- `tokens/green-slaad.webp` — lorc (derivative of `game-icons/lorc/frog.svg`) — <https://game-icons.net/1x1/lorc/frog.html> — CC-BY-3.0
+- `tokens/grell.webp` — lorc (derivative of `game-icons/lorc/brain-stem.svg`) — <https://game-icons.net/1x1/lorc/brain-stem.html> — CC-BY-3.0
+- `tokens/grick-ancient.webp` — lorc (derivative of `game-icons/lorc/curled-tentacle.svg`) — <https://game-icons.net/1x1/lorc/curled-tentacle.html> — CC-BY-3.0
+- `tokens/gulthias-blight.webp` — delapouite (derivative of `game-icons/delapouite/tree-roots.svg`) — <https://game-icons.net/1x1/delapouite/tree-roots.html> — CC-BY-3.0
+- `tokens/haunting-revenant.webp` — lorc (derivative of `game-icons/lorc/guarded-tower.svg`) — <https://game-icons.net/1x1/lorc/guarded-tower.html> — CC-BY-3.0
+- `tokens/helmed-horror.webp` — lorc (derivative of `game-icons/lorc/breastplate.svg`) — <https://game-icons.net/1x1/lorc/breastplate.html> — CC-BY-3.0
+- `tokens/hobgoblin-warlord.webp` — delapouite (derivative of `game-icons/delapouite/orc-head.svg`) — <https://game-icons.net/1x1/delapouite/orc-head.html> — CC-BY-3.0
+- `tokens/hook-horror.webp` — lorc (derivative of `game-icons/lorc/bird-mask.svg`) — <https://game-icons.net/1x1/lorc/bird-mask.html> — CC-BY-3.0
+- `tokens/intellect-devourer.webp` — lorc (derivative of `game-icons/lorc/brain.svg`) — <https://game-icons.net/1x1/lorc/brain.html> — CC-BY-3.0
+- `tokens/jackalwere.webp` — lorc (derivative of `game-icons/lorc/wolf-head.svg`) — <https://game-icons.net/1x1/lorc/wolf-head.html> — CC-BY-3.0
+- `tokens/juvenile-shadow-dragon.webp` — lorc (derivative of `game-icons/lorc/dragon-head.svg`) — <https://game-icons.net/1x1/lorc/dragon-head.html> — CC-BY-3.0
+- `tokens/kenku.webp` — lorc (derivative of `game-icons/lorc/bird-mask.svg`) — <https://game-icons.net/1x1/lorc/bird-mask.html> — CC-BY-3.0
+- `tokens/kuo-toa-archpriest.webp` — delapouite (derivative of `game-icons/delapouite/ceremonial-mask.svg`) — <https://game-icons.net/1x1/delapouite/ceremonial-mask.html> — CC-BY-3.0
+- `tokens/kuo-toa-monitor.webp` — lorc (derivative of `game-icons/lorc/sea-dragon.svg`) — <https://game-icons.net/1x1/lorc/sea-dragon.html> — CC-BY-3.0
+- `tokens/kuo-toa-whip.webp` — delapouite (derivative of `game-icons/delapouite/horned-reptile.svg`) — <https://game-icons.net/1x1/delapouite/horned-reptile.html> — CC-BY-3.0
+- `tokens/kuo-toa.webp` — lorc (derivative of `game-icons/lorc/frog.svg`) — <https://game-icons.net/1x1/lorc/frog.html> — CC-BY-3.0
+- `tokens/lacedon-ghoul.webp` — delapouite (derivative of `game-icons/delapouite/shambling-zombie.svg`) — <https://game-icons.net/1x1/delapouite/shambling-zombie.html> — CC-BY-3.0
+- `tokens/larva.webp` — lorc (derivative of `game-icons/lorc/snail.svg`) — <https://game-icons.net/1x1/lorc/snail.html> — CC-BY-3.0
+- `tokens/lizardfolk-geomancer.webp` — delapouite (derivative of `game-icons/delapouite/horned-reptile.svg`) — <https://game-icons.net/1x1/delapouite/horned-reptile.html> — CC-BY-3.0
+- `tokens/lizardfolk-sovereign.webp` — delapouite (derivative of `game-icons/delapouite/horned-reptile.svg`) — <https://game-icons.net/1x1/delapouite/horned-reptile.html> — CC-BY-3.0
+- `tokens/mage-apprentice.webp` — lorc (derivative of `game-icons/lorc/robe.svg`) — <https://game-icons.net/1x1/lorc/robe.html> — CC-BY-3.0
+- `tokens/manes-vaporspawn.webp` — delapouite (derivative of `game-icons/delapouite/fog.svg`) — <https://game-icons.net/1x1/delapouite/fog.html> — CC-BY-3.0
+- `tokens/manes.webp` — lorc (derivative of `game-icons/lorc/daemon-skull.svg`) — <https://game-icons.net/1x1/lorc/daemon-skull.html> — CC-BY-3.0
+- `tokens/marid.webp` — lorc (derivative of `game-icons/lorc/big-wave.svg`) — <https://game-icons.net/1x1/lorc/big-wave.html> — CC-BY-3.0
+- `tokens/merfolk-wavebender.webp` — lorc (derivative of `game-icons/lorc/wave-crest.svg`) — <https://game-icons.net/1x1/lorc/wave-crest.html> — CC-BY-3.0
+- `tokens/mezzoloth.webp` — lorc (derivative of `game-icons/lorc/wasp-sting.svg`) — <https://game-icons.net/1x1/lorc/wasp-sting.html> — CC-BY-3.0
+- `tokens/mind-flayer-arcanist.webp` — lorc (derivative of `game-icons/lorc/spiral-tentacle.svg`) — <https://game-icons.net/1x1/lorc/spiral-tentacle.html> — CC-BY-3.0
+- `tokens/mind-flayer.webp` — lorc (derivative of `game-icons/lorc/telepathy.svg`) — <https://game-icons.net/1x1/lorc/telepathy.html> — CC-BY-3.0
+- `tokens/modron-duodrone.webp` — lorc (derivative of `game-icons/lorc/gears.svg`) — <https://game-icons.net/1x1/lorc/gears.html> — CC-BY-3.0
+- `tokens/modron-monodrone.webp` — lorc (derivative of `game-icons/lorc/cog.svg`) — <https://game-icons.net/1x1/lorc/cog.html> — CC-BY-3.0
+- `tokens/modron-pentadrone.webp` — lorc (derivative of `game-icons/lorc/clockwork.svg`) — <https://game-icons.net/1x1/lorc/clockwork.html> — CC-BY-3.0
+- `tokens/modron-quadrone.webp` — lorc (derivative of `game-icons/lorc/robot-golem.svg`) — <https://game-icons.net/1x1/lorc/robot-golem.html> — CC-BY-3.0
+- `tokens/modron-tridrone.webp` — lorc (derivative of `game-icons/lorc/clockwork.svg`) — <https://game-icons.net/1x1/lorc/clockwork.html> — CC-BY-3.0
+- `tokens/mud-mephit.webp` — sbed (derivative of `game-icons/sbed/poison-cloud.svg`) — <https://game-icons.net/1x1/sbed/poison-cloud.html> — CC-BY-3.0
+- `tokens/myconid-adult.webp` — lorc (derivative of `game-icons/lorc/mushroom.svg`) — <https://game-icons.net/1x1/lorc/mushroom.html> — CC-BY-3.0
+- `tokens/myconid-sovereign.webp` — lorc (derivative of `game-icons/lorc/mushroom.svg`) — <https://game-icons.net/1x1/lorc/mushroom.html> — CC-BY-3.0
+- `tokens/myconid-spore-servant.webp` — lorc (derivative of `game-icons/lorc/mushroom.svg`) — <https://game-icons.net/1x1/lorc/mushroom.html> — CC-BY-3.0
+- `tokens/myconid-sprout.webp` — delapouite (derivative of `game-icons/delapouite/mushrooms-cluster.svg`) — <https://game-icons.net/1x1/delapouite/mushrooms-cluster.html> — CC-BY-3.0
+- `tokens/needle-blight.webp` — lorc (derivative of `game-icons/lorc/thorned-arrow.svg`) — <https://game-icons.net/1x1/lorc/thorned-arrow.html> — CC-BY-3.0
+- `tokens/nightmare.webp` — delapouite (derivative of `game-icons/delapouite/cavalry.svg`) — <https://game-icons.net/1x1/delapouite/cavalry.html> — CC-BY-3.0
+- `tokens/noble-prodigy.webp` — delapouite (derivative of `game-icons/delapouite/imperial-crown.svg`) — <https://game-icons.net/1x1/delapouite/imperial-crown.html> — CC-BY-3.0
+- `tokens/nycaloth.webp` — delapouite (derivative of `game-icons/delapouite/war-axe.svg`) — <https://game-icons.net/1x1/delapouite/war-axe.html> — CC-BY-3.0
+- `tokens/ogrillon-ogre.webp` — delapouite (derivative of `game-icons/delapouite/giant.svg`) — <https://game-icons.net/1x1/delapouite/giant.html> — CC-BY-3.0
+- `tokens/performer-legend.webp` — lorc (derivative of `game-icons/lorc/drama-masks.svg`) — <https://game-icons.net/1x1/lorc/drama-masks.html> — CC-BY-3.0
+- `tokens/performer-maestro.webp` — lorc (derivative of `game-icons/lorc/drama-masks.svg`) — <https://game-icons.net/1x1/lorc/drama-masks.html> — CC-BY-3.0
+- `tokens/performer.webp` — delapouite (derivative of `game-icons/delapouite/carnival-mask.svg`) — <https://game-icons.net/1x1/delapouite/carnival-mask.html> — CC-BY-3.0
+- `tokens/peryton.webp` — lorc (derivative of `game-icons/lorc/stag-head.svg`) — <https://game-icons.net/1x1/lorc/stag-head.html> — CC-BY-3.0
+- `tokens/piercer.webp` — lorc (derivative of `game-icons/lorc/rock.svg`) — <https://game-icons.net/1x1/lorc/rock.html> — CC-BY-3.0
+- `tokens/pirate-admiral.webp` — delapouite (derivative of `game-icons/delapouite/pirate-hat.svg`) — <https://game-icons.net/1x1/delapouite/pirate-hat.html> — CC-BY-3.0
+- `tokens/pixie-wonderbringer.webp` — delapouite (derivative of `game-icons/delapouite/fairy.svg`) — <https://game-icons.net/1x1/delapouite/fairy.html> — CC-BY-3.0
+- `tokens/pixie.webp` — delapouite (derivative of `game-icons/delapouite/fairy.svg`) — <https://game-icons.net/1x1/delapouite/fairy.html> — CC-BY-3.0
+- `tokens/poltergeist.webp` — lorc (derivative of `game-icons/lorc/ghost.svg`) — <https://game-icons.net/1x1/lorc/ghost.html> — CC-BY-3.0
+- `tokens/primeval-owlbear.webp` — delapouite (derivative of `game-icons/delapouite/bear-head.svg`) — <https://game-icons.net/1x1/delapouite/bear-head.html> — CC-BY-3.0
+- `tokens/psychic-gray-ooze.webp` — lorc (derivative of `game-icons/lorc/brain.svg`) — <https://game-icons.net/1x1/lorc/brain.html> — CC-BY-3.0
+- `tokens/quaggoth-thonot.webp` — delapouite (derivative of `game-icons/delapouite/bear-head.svg`) — <https://game-icons.net/1x1/delapouite/bear-head.html> — CC-BY-3.0
+- `tokens/quaggoth.webp` — delapouite (derivative of `game-icons/delapouite/bear-head.svg`) — <https://game-icons.net/1x1/delapouite/bear-head.html> — CC-BY-3.0
+- `tokens/questing-knight.webp` — lorc (derivative of `game-icons/lorc/visored-helm.svg`) — <https://game-icons.net/1x1/lorc/visored-helm.html> — CC-BY-3.0
+- `tokens/red-slaad.webp` — lorc (derivative of `game-icons/lorc/steel-claws.svg`) — <https://game-icons.net/1x1/lorc/steel-claws.html> — CC-BY-3.0
+- `tokens/revenant.webp` — delapouite (derivative of `game-icons/delapouite/floating-ghost.svg`) — <https://game-icons.net/1x1/delapouite/floating-ghost.html> — CC-BY-3.0
+- `tokens/sahuagin-baron.webp` — lorc (derivative of `game-icons/lorc/barbed-spear.svg`) — <https://game-icons.net/1x1/lorc/barbed-spear.html> — CC-BY-3.0
+- `tokens/sahuagin-priest.webp` — lorc (derivative of `game-icons/lorc/sea-dragon.svg`) — <https://game-icons.net/1x1/lorc/sea-dragon.html> — CC-BY-3.0
+- `tokens/salamander-fire-snake.webp` — lorc (derivative of `game-icons/lorc/dragon-spiral.svg`) — <https://game-icons.net/1x1/lorc/dragon-spiral.html> — CC-BY-3.0
+- `tokens/salamander-inferno-master.webp` — lorc (derivative of `game-icons/lorc/ifrit.svg`) — <https://game-icons.net/1x1/lorc/ifrit.html> — CC-BY-3.0
+- `tokens/satyr-revelmaster.webp` — lorc (derivative of `game-icons/lorc/lyre.svg`) — <https://game-icons.net/1x1/lorc/lyre.html> — CC-BY-3.0
+- `tokens/scarecrow.webp` — lorc (derivative of `game-icons/lorc/puppet.svg`) — <https://game-icons.net/1x1/lorc/puppet.html> — CC-BY-3.0
+- `tokens/scout-captain.webp` — lorc (derivative of `game-icons/lorc/arrow-scope.svg`) — <https://game-icons.net/1x1/lorc/arrow-scope.html> — CC-BY-3.0
+- `tokens/shadow-demon.webp` — lorc (derivative of `game-icons/lorc/shadow-grasp.svg`) — <https://game-icons.net/1x1/lorc/shadow-grasp.html> — CC-BY-3.0
+- `tokens/shadow-dragon.webp` — lorc (derivative of `game-icons/lorc/dragon-head.svg`) — <https://game-icons.net/1x1/lorc/dragon-head.html> — CC-BY-3.0
+- `tokens/smoke-mephit.webp` — darkzaitzev (derivative of `game-icons/darkzaitzev/smoke-bomb.svg`) — <https://game-icons.net/1x1/darkzaitzev/smoke-bomb.html> — CC-BY-3.0
+- `tokens/spectator.webp` — lorc (derivative of `game-icons/lorc/gaze.svg`) — <https://game-icons.net/1x1/lorc/gaze.html> — CC-BY-3.0
+- `tokens/sphinx-of-secrets.webp` — lorc (derivative of `game-icons/lorc/feathered-wing.svg`) — <https://game-icons.net/1x1/lorc/feathered-wing.html> — CC-BY-3.0
+- `tokens/spined-devil.webp` — delapouite (derivative of `game-icons/delapouite/spiky-wing.svg`) — <https://game-icons.net/1x1/delapouite/spiky-wing.html> — CC-BY-3.0
+- `tokens/spy-master.webp` — lorc (derivative of `game-icons/lorc/rogue.svg`) — <https://game-icons.net/1x1/lorc/rogue.html> — CC-BY-3.0
+- `tokens/swarm-of-crawling-claw.webp` — delapouite (derivative of `game-icons/delapouite/skeletal-hand.svg`) — <https://game-icons.net/1x1/delapouite/skeletal-hand.html> — CC-BY-3.0
+- `tokens/swarm-of-dretch.webp` — delapouite (derivative of `game-icons/delapouite/meeple-army.svg`) — <https://game-icons.net/1x1/delapouite/meeple-army.html> — CC-BY-3.0
+- `tokens/swarm-of-larvae.webp` — delapouite (derivative of `game-icons/delapouite/ants.svg`) — <https://game-icons.net/1x1/delapouite/ants.html> — CC-BY-3.0
+- `tokens/swarm-of-lemures.webp` — delapouite (derivative of `game-icons/delapouite/meeple-army.svg`) — <https://game-icons.net/1x1/delapouite/meeple-army.html> — CC-BY-3.0
+- `tokens/swarm-of-stirges.webp` — lorc (derivative of `game-icons/lorc/missile-swarm.svg`) — <https://game-icons.net/1x1/lorc/missile-swarm.html> — CC-BY-3.0
+- `tokens/thri-kreen-marauder.webp` — lorc (derivative of `game-icons/lorc/wasp-sting.svg`) — <https://game-icons.net/1x1/lorc/wasp-sting.html> — CC-BY-3.0
+- `tokens/thri-kreen-psion.webp` — lorc (derivative of `game-icons/lorc/angular-spider.svg`) — <https://game-icons.net/1x1/lorc/angular-spider.html> — CC-BY-3.0
+- `tokens/tree-blight.webp` — cathelineau (derivative of `game-icons/cathelineau/tree-face.svg`) — <https://game-icons.net/1x1/cathelineau/tree-face.html> — CC-BY-3.0
+- `tokens/troglodyte.webp` — lorc (derivative of `game-icons/lorc/metal-scales.svg`) — <https://game-icons.net/1x1/lorc/metal-scales.html> — CC-BY-3.0
+- `tokens/twig-blight.webp` — delapouite (derivative of `game-icons/delapouite/tree-roots.svg`) — <https://game-icons.net/1x1/delapouite/tree-roots.html> — CC-BY-3.0
+- `tokens/ultroloth.webp` — delapouite (derivative of `game-icons/delapouite/warlock-eye.svg`) — <https://game-icons.net/1x1/delapouite/warlock-eye.html> — CC-BY-3.0
+- `tokens/umber-hulk.webp` — lorc (derivative of `game-icons/lorc/groundbreaker.svg`) — <https://game-icons.net/1x1/lorc/groundbreaker.html> — CC-BY-3.0
+- `tokens/vampire-nightbringer.webp` — delapouite (derivative of `game-icons/delapouite/vampire-cape.svg`) — <https://game-icons.net/1x1/delapouite/vampire-cape.html> — CC-BY-3.0
+- `tokens/vampire-umbral-lord.webp` — delapouite (derivative of `game-icons/delapouite/vampire-cape.svg`) — <https://game-icons.net/1x1/delapouite/vampire-cape.html> — CC-BY-3.0
+- `tokens/vine-blight.webp` — lorc (derivative of `game-icons/lorc/vine-whip.svg`) — <https://game-icons.net/1x1/lorc/vine-whip.html> — CC-BY-3.0
+- `tokens/violet-fungus-necrohulk.webp` — delapouite (derivative of `game-icons/delapouite/mushrooms-cluster.svg`) — <https://game-icons.net/1x1/delapouite/mushrooms-cluster.html> — CC-BY-3.0
+- `tokens/warrior-commander.webp` — lorc (derivative of `game-icons/lorc/crossed-swords.svg`) — <https://game-icons.net/1x1/lorc/crossed-swords.html> — CC-BY-3.0
+- `tokens/water-weird.webp` — lorc (derivative of `game-icons/lorc/water-bolt.svg`) — <https://game-icons.net/1x1/lorc/water-bolt.html> — CC-BY-3.0
+- `tokens/winged-kobold.webp` — Lorc (derivative of `game-icons/lorc/bat-wing.svg`) — <https://game-icons.net/1x1/lorc/bat-wing.html> — CC-BY-3.0
+- `tokens/yeti.webp` — lorc (derivative of `game-icons/lorc/icicles-aura.svg`) — <https://game-icons.net/1x1/lorc/icicles-aura.html> — CC-BY-3.0
+- `tokens/yochlol.webp` — lorc (derivative of `game-icons/lorc/spider-web.svg`) — <https://game-icons.net/1x1/lorc/spider-web.html> — CC-BY-3.0
+- `tokens/young-remorhaz.webp` — delapouite (derivative of `game-icons/delapouite/horned-reptile.svg`) — <https://game-icons.net/1x1/delapouite/horned-reptile.html> — CC-BY-3.0
+- `tokens/yuan-ti-abomination.webp` — lorc (derivative of `game-icons/lorc/ouroboros.svg`) — <https://game-icons.net/1x1/lorc/ouroboros.html> — CC-BY-3.0
+- `tokens/yuan-ti-infiltrator.webp` — lorc (derivative of `game-icons/lorc/ouroboros.svg`) — <https://game-icons.net/1x1/lorc/ouroboros.html> — CC-BY-3.0
+- `tokens/yuan-ti-malison-type-1.webp` — lorc (derivative of `game-icons/lorc/ouroboros.svg`) — <https://game-icons.net/1x1/lorc/ouroboros.html> — CC-BY-3.0
+- `tokens/yuan-ti-malison-type-2.webp` — lorc (derivative of `game-icons/lorc/ouroboros.svg`) — <https://game-icons.net/1x1/lorc/ouroboros.html> — CC-BY-3.0
+- `tokens/yuan-ti-malison-type-3.webp` — sbed (derivative of `game-icons/sbed/poison.svg`) — <https://game-icons.net/1x1/sbed/poison.html> — CC-BY-3.0
+
+<!-- m2-token-derivatives:end -->
+
+## M2 additional curated icons
+
+- `game-icons/lorc/magic-shield.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/magic-shield.html
+- `game-icons/lorc/winged-leg.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/winged-leg.html
+- `game-icons/delapouite/barrier.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/barrier.html
+- `game-icons/lorc/fairy-wand.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fairy-wand.html
+- `game-icons/lorc/fire-punch.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fire-punch.html
+- `game-icons/lorc/crescent-blade.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crescent-blade.html
+- `game-icons/delapouite/bolt-spell-cast.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/bolt-spell-cast.html
+- `game-icons/lorc/screaming.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/screaming.html
+- `game-icons/delapouite/jump-across.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/jump-across.html
+- `game-icons/delapouite/torch.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/torch.html
+- `game-icons/lorc/sunbeams.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sunbeams.html
+- `game-icons/lorc/mirror-mirror.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/mirror-mirror.html
+- `game-icons/lorc/mailed-fist.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/mailed-fist.html
+- `game-icons/andymeneely/riposte.svg` — andymeneely, CC-BY-3.0, https://game-icons.net/1x1/andymeneely/riposte.html
+- `game-icons/lorc/bloody-sword.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/bloody-sword.html
+- `game-icons/delapouite/soul-vessel.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/soul-vessel.html
+- `game-icons/felbrigg/dodge.svg` — felbrigg, CC-BY-3.0, https://game-icons.net/1x1/felbrigg/dodge.html
+- `game-icons/lorc/marrow-drain.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/marrow-drain.html
+- `game-icons/lorc/atomic-slashes.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/atomic-slashes.html
+- `game-icons/delapouite/flail.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/flail.html
+- `game-icons/lorc/winged-sword.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/winged-sword.html
+- `game-icons/lorc/shining-sword.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/shining-sword.html
+- `game-icons/delapouite/wood-club.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/wood-club.html
+- `game-icons/lorc/concentration-orb.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/concentration-orb.html
+- `game-icons/lorc/blade-bite.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/blade-bite.html
+- `game-icons/lorc/rally-the-troops.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/rally-the-troops.html
+- `game-icons/lorc/fist.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fist.html
+- `game-icons/lorc/monster-grasp.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/monster-grasp.html
+- `game-icons/lorc/life-tap.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/life-tap.html
+- `game-icons/lorc/shadow-follower.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/shadow-follower.html
+- `game-icons/lorc/echo-ripples.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/echo-ripples.html
+- `game-icons/lorc/wizard-staff.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wizard-staff.html
+- `game-icons/lorc/whip.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/whip.html
+- `game-icons/lorc/wave-strike.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wave-strike.html
+- `game-icons/lorc/bright-explosion.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/bright-explosion.html
+- `game-icons/lorc/pollen-dust.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/pollen-dust.html
+- `game-icons/lorc/crossed-sabres.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crossed-sabres.html
+- `game-icons/lorc/piercing-sword.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/piercing-sword.html
+- `game-icons/skoll/sound-waves.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/sound-waves.html
+- `game-icons/lorc/pentagram-rose.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/pentagram-rose.html
+- `game-icons/darkzaitzev/acrobatic.svg` — darkzaitzev, CC-BY-3.0, https://game-icons.net/1x1/darkzaitzev/acrobatic.html
+- `game-icons/delapouite/bow-arrow.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/bow-arrow.html
+- `game-icons/carl-olsen/crossbow.svg` — carl-olsen, CC-BY-3.0, https://game-icons.net/1x1/carl-olsen/crossbow.html
+- `game-icons/lorc/halberd.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/halberd.html
+- `game-icons/lorc/two-shadows.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/two-shadows.html
+- `game-icons/skoll/hasty-grave.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/hasty-grave.html
+- `game-icons/delapouite/two-handed-sword.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/two-handed-sword.html
+- `game-icons/delapouite/high-tide.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/high-tide.html
+- `game-icons/lorc/spiral-arrow.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spiral-arrow.html
+- `game-icons/willdabeast/chain-lightning.svg` — willdabeast, CC-BY-3.0, https://game-icons.net/1x1/willdabeast/chain-lightning.html
+- `game-icons/lorc/prayer.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/prayer.html
+- `game-icons/lorc/ember-shot.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ember-shot.html
+- `game-icons/lorc/cannon.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/cannon.html
+- `game-icons/lorc/bubbling-flask.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/bubbling-flask.html
+- `game-icons/delapouite/mighty-horn.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/mighty-horn.html
+- `game-icons/caro-asercion/deer-head.svg` — caro-asercion, CC-BY-3.0, https://game-icons.net/1x1/caro-asercion/deer-head.html
+- `game-icons/lorc/stone-block.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/stone-block.html
+- `game-icons/lorc/ringed-beam.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ringed-beam.html
+- `game-icons/delapouite/sandstorm.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/sandstorm.html
+- `game-icons/lorc/reaper-scythe.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/reaper-scythe.html
+- `game-icons/lorc/bolt-shield.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/bolt-shield.html
+- `game-icons/zajkonur/skull-with-syringe.svg` — zajkonur, CC-BY-3.0, https://game-icons.net/1x1/zajkonur/skull-with-syringe.html
+- `game-icons/delapouite/dragon-shield.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/dragon-shield.html
+- `game-icons/delapouite/time-synchronization.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/time-synchronization.html
+- `game-icons/lorc/unstable-orb.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/unstable-orb.html
+- `game-icons/lorc/glowing-hands.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/glowing-hands.html
+- `game-icons/faithtoken/forward-sun.svg` — faithtoken, CC-BY-3.0, https://game-icons.net/1x1/faithtoken/forward-sun.html
+- `game-icons/delapouite/magick-trick.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/magick-trick.html
+- `game-icons/skoll/hexes.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/hexes.html
+- `game-icons/delapouite/sharp-axe.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/sharp-axe.html
+- `game-icons/lorc/ink-swirl.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ink-swirl.html
+- `game-icons/lorc/teleport.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/teleport.html
+- `game-icons/lorc/energy-sword.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/energy-sword.html
+- `game-icons/skoll/blood.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/blood.html
+- `game-icons/skoll/siege-ram.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/siege-ram.html
+- `game-icons/sbed/regeneration.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/regeneration.html
+- `game-icons/delapouite/striped-sun.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/striped-sun.html
+- `game-icons/lorc/sun.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sun.html
+- `game-icons/lorc/rune-stone.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/rune-stone.html
+- `game-icons/lorc/quick-slash.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/quick-slash.html
+- `game-icons/delapouite/sunset.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/sunset.html
+- `game-icons/lorc/fire-ring.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fire-ring.html
+- `game-icons/lorc/crystal-wand.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crystal-wand.html
+- `game-icons/lorc/music-spell.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/music-spell.html
+- `game-icons/skoll/open-palm.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/open-palm.html
+- `game-icons/lorc/spiral-thrust.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spiral-thrust.html
+- `game-icons/lorc/fire-wave.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fire-wave.html
+- `game-icons/delapouite/sun-spear.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/sun-spear.html
+- `game-icons/delapouite/crosshair.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/crosshair.html
+- `game-icons/lorc/dragon-breath.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/dragon-breath.html
+- `game-icons/delapouite/eye-target.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/eye-target.html
+- `game-icons/lorc/paw.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/paw.html
+- `game-icons/lorc/barbed-star.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/barbed-star.html
+- `game-icons/lorc/serrated-slash.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/serrated-slash.html
+- `game-icons/lorc/electric-whip.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/electric-whip.html
+- `game-icons/lorc/bubbling-beam.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/bubbling-beam.html
+- `game-icons/delapouite/guards.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/guards.html
+- `game-icons/lorc/chemical-drop.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/chemical-drop.html
+- `game-icons/lorc/butterfly.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/butterfly.html
+- `game-icons/delapouite/shield-opposition.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/shield-opposition.html
+- `game-icons/lorc/spark-spirit.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spark-spirit.html
+- `game-icons/delapouite/tongue.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/tongue.html
+- `game-icons/lorc/on-target.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/on-target.html
+- `game-icons/lorc/battle-axe.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/battle-axe.html
+- `game-icons/lorc/winged-shield.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/winged-shield.html
+- `game-icons/lorc/fire-ray.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fire-ray.html
+- `game-icons/lorc/wingfoot.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wingfoot.html
+- `game-icons/lorc/magic-lamp.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/magic-lamp.html
+- `game-icons/lorc/thunder-skull.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/thunder-skull.html
+- `game-icons/lorc/crossed-axes.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crossed-axes.html
+- `game-icons/lorc/candle-light.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/candle-light.html
+- `game-icons/lorc/magic-palm.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/magic-palm.html
+- `game-icons/lorc/poison-bottle.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/poison-bottle.html
+- `game-icons/lorc/sprint.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sprint.html
+- `game-icons/delapouite/tree-growth.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/tree-growth.html
+- `game-icons/delapouite/shield-impact.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/shield-impact.html
+- `game-icons/delapouite/templar-shield.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/templar-shield.html
+- `game-icons/sbed/water-drop.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/water-drop.html
+- `game-icons/lorc/sonic-shout.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sonic-shout.html
+- `game-icons/lorc/shattered-glass.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/shattered-glass.html
+- `game-icons/lorc/lightning-arc.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/lightning-arc.html
+- `game-icons/lorc/crystal-ball.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crystal-ball.html
+- `game-icons/lorc/heart-organ.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/heart-organ.html
+- `game-icons/sbed/acid.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/acid.html
+- `game-icons/lorc/broadsword.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/broadsword.html
+- `game-icons/lorc/explosion-rays.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/explosion-rays.html
+- `game-icons/sbed/shield.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/shield.html
+- `game-icons/lorc/run.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/run.html
+- `game-icons/lorc/edged-shield.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/edged-shield.html
+- `game-icons/lorc/ice-bolt.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ice-bolt.html
+- `game-icons/lorc/lightning-slashes.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/lightning-slashes.html
+- `game-icons/lorc/daggers.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/daggers.html
+- `game-icons/lorc/fire-dash.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fire-dash.html
+- `game-icons/delapouite/warhammer.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/warhammer.html
+- `game-icons/lorc/death-zone.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/death-zone.html
+- `game-icons/lorc/thorny-tentacle.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/thorny-tentacle.html
+- `game-icons/lorc/saber-slash.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/saber-slash.html
+- `game-icons/delapouite/bug-net.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/bug-net.html
+- `game-icons/lorc/meat.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/meat.html
+- `game-icons/delapouite/horseshoe.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/horseshoe.html
+- `game-icons/delapouite/attached-shield.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/attached-shield.html
+- `game-icons/lorc/pointy-sword.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/pointy-sword.html
+- `game-icons/lorc/ghost-ally.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ghost-ally.html
+- `game-icons/lorc/wildfires.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wildfires.html
+- `game-icons/lorc/flame-tunnel.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/flame-tunnel.html
+- `game-icons/delapouite/bottled-shadow.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/bottled-shadow.html
+- `game-icons/lorc/maze.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/maze.html
+- `game-icons/lorc/energy-arrow.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/energy-arrow.html
+- `game-icons/lorc/thorn-helix.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/thorn-helix.html
+- `game-icons/lorc/portal.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/portal.html
+- `game-icons/lorc/plain-dagger.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/plain-dagger.html
+- `game-icons/lorc/feather.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/feather.html
+- `game-icons/lorc/evil-book.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/evil-book.html
+- `game-icons/lorc/crystalize.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crystalize.html
+- `game-icons/lorc/burning-meteor.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/burning-meteor.html
+- `game-icons/lorc/flaming-arrow.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/flaming-arrow.html
+- `game-icons/lorc/quake-stomp.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/quake-stomp.html
+- `game-icons/lorc/anvil-impact.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/anvil-impact.html
+- `game-icons/lorc/sleepy.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sleepy.html
+- `game-icons/lorc/shatter.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/shatter.html
+- `game-icons/heavenly-dog/defensive-wall.svg` — heavenly-dog, CC-BY-3.0, https://game-icons.net/1x1/heavenly-dog/defensive-wall.html
+- `game-icons/lorc/knife-thrust.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/knife-thrust.html
+- `game-icons/delapouite/hand-grip.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/hand-grip.html
+- `game-icons/lorc/plasma-bolt.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/plasma-bolt.html
+- `game-icons/lorc/magic-gate.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/magic-gate.html
+- `game-icons/lorc/laurel-crown.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/laurel-crown.html
+- `game-icons/lorc/lightning-branches.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/lightning-branches.html
+- `game-icons/delapouite/jewel-crown.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/jewel-crown.html
+- `game-icons/lorc/blade-fall.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/blade-fall.html
+
+## M3 additional curated icons
+
+- `game-icons/delapouite/star-formation.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/star-formation.html
+- `game-icons/delapouite/dream-catcher.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/dream-catcher.html
+- `game-icons/delapouite/cape.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/cape.html
+- `game-icons/lorc/iron-mask.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/iron-mask.html
+- `game-icons/delapouite/night-vision.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/night-vision.html
+- `game-icons/lorc/oak.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/oak.html
+- `game-icons/lorc/muscle-up.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/muscle-up.html
+- `game-icons/caro-asercion/astrolabe.svg` — caro-asercion, CC-BY-3.0, https://game-icons.net/1x1/caro-asercion/astrolabe.html
+- `game-icons/lorc/domino-mask.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/domino-mask.html
+- `game-icons/lorc/star-swirl.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/star-swirl.html
+- `game-icons/lorc/layered-armor.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/layered-armor.html
+- `game-icons/delapouite/armor-upgrade.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/armor-upgrade.html
+- `game-icons/darkzaitzev/running-ninja.svg` — darkzaitzev, CC-BY-3.0, https://game-icons.net/1x1/darkzaitzev/running-ninja.html
+- `game-icons/lorc/book-aura.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/book-aura.html
+- `game-icons/lorc/backstab.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/backstab.html
+- `game-icons/lorc/swords-emblem.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/swords-emblem.html
+- `game-icons/lorc/duality.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/duality.html
+- `game-icons/caro-asercion/tarot-18-the-moon.svg` — caro-asercion, CC-BY-3.0, https://game-icons.net/1x1/caro-asercion/tarot-18-the-moon.html
+- `game-icons/lorc/boot-prints.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/boot-prints.html
+- `game-icons/cathelineau/holy-oak.svg` — cathelineau, CC-BY-3.0, https://game-icons.net/1x1/cathelineau/holy-oak.html
+- `game-icons/caro-asercion/willow-tree.svg` — caro-asercion, CC-BY-3.0, https://game-icons.net/1x1/caro-asercion/willow-tree.html
+- `game-icons/delapouite/perspective-dice-six.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/perspective-dice-six.html
+- `game-icons/seregacthtuf/thought-bubble.svg` — seregacthtuf, CC-BY-3.0, https://game-icons.net/1x1/seregacthtuf/thought-bubble.html
+- `game-icons/lorc/magnet-blast.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/magnet-blast.html
+- `game-icons/delapouite/rolling-dice-cup.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/rolling-dice-cup.html
+- `game-icons/lorc/gem-chain.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/gem-chain.html
+- `game-icons/lorc/life-in-the-balance.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/life-in-the-balance.html
+- `game-icons/zeromancer/heart-plus.svg` — zeromancer, CC-BY-3.0, https://game-icons.net/1x1/zeromancer/heart-plus.html
+- `game-icons/lorc/foot-trip.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/foot-trip.html
+- `game-icons/delapouite/hunter-eyes.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/hunter-eyes.html
+- `game-icons/delapouite/yin-yang.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/yin-yang.html
+- `game-icons/lorc/magnet.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/magnet.html
+- `game-icons/lorc/cloak-dagger.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/cloak-dagger.html
+- `game-icons/lorc/flame-spin.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/flame-spin.html
+- `game-icons/caro-asercion/mountain-climbing.svg` — caro-asercion, CC-BY-3.0, https://game-icons.net/1x1/caro-asercion/mountain-climbing.html
+- `game-icons/delapouite/blindfold.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/blindfold.html
+- `game-icons/delapouite/heart-armor.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/heart-armor.html
+- `game-icons/delapouite/classical-knowledge.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/classical-knowledge.html
+- `game-icons/delapouite/crafting.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/crafting.html
+- `game-icons/delapouite/sword-brandish.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/sword-brandish.html
+- `game-icons/delapouite/fire-gem.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/fire-gem.html
+- `game-icons/delapouite/metal-plate.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/metal-plate.html
+- `game-icons/delapouite/leather-armor.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/leather-armor.html
+- `game-icons/delapouite/chest-armor.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/chest-armor.html
+- `game-icons/lorc/scale-mail.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/scale-mail.html
+- `game-icons/delapouite/binoculars.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/binoculars.html
+- `game-icons/delapouite/cross-shield.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/cross-shield.html
+- `game-icons/delapouite/body-balance.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/body-balance.html
+- `game-icons/skoll/halt.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/halt.html
+- `game-icons/delapouite/shield-bash.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/shield-bash.html
+- `game-icons/delapouite/ribbon-medal.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/ribbon-medal.html
+- `game-icons/delapouite/extra-vision.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/extra-vision.html
+- `game-icons/lorc/windy-stripes.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/windy-stripes.html
+- `game-icons/lorc/beer-stein.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/beer-stein.html
+- `game-icons/lorc/thrown-knife.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/thrown-knife.html
+- `game-icons/sbed/health-increase.svg` — sbed, CC-BY-3.0, https://game-icons.net/1x1/sbed/health-increase.html
+- `game-icons/lorc/anvil.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/anvil.html
+- `game-icons/delapouite/jester-hat.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/jester-hat.html
+- `game-icons/delapouite/sickle.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/sickle.html
+- `game-icons/delapouite/watchtower.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/watchtower.html
+- `game-icons/lorc/journey.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/journey.html
+- `game-icons/delapouite/hut.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/hut.html
+- `game-icons/delapouite/weight-scale.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/weight-scale.html
+- `game-icons/lorc/galleon.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/galleon.html
+- `game-icons/lorc/quill-ink.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/quill-ink.html
+- `game-icons/delapouite/peace-dove.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/peace-dove.html
+- `game-icons/carl-olsen/flame.svg` — carl-olsen, CC-BY-3.0, https://game-icons.net/1x1/carl-olsen/flame.html
+- `game-icons/lorc/candle-flame.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/candle-flame.html
+- `game-icons/skoll/breaking-chain.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/breaking-chain.html
+- `game-icons/delapouite/health-capsule.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/health-capsule.html
+- `game-icons/lorc/manacles.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/manacles.html
+- `game-icons/lorc/frozen-block.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/frozen-block.html
+- `game-icons/lorc/gem-pendant.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/gem-pendant.html
+- `game-icons/lorc/extraction-orb.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/extraction-orb.html
+- `game-icons/lorc/heavy-lightning.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/heavy-lightning.html
+- `game-icons/delapouite/dart.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/dart.html
+- `game-icons/lorc/sewing-needle.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/sewing-needle.html
+- `game-icons/delapouite/hills.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/hills.html
+- `game-icons/lorc/vine-leaf.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/vine-leaf.html
+- `game-icons/delapouite/prayer-beads.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/prayer-beads.html
+- `game-icons/lorc/ankh.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/ankh.html
+- `game-icons/lorc/cloud-ring.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/cloud-ring.html
+- `game-icons/delapouite/ring.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/ring.html
+- `game-icons/lorc/dove.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/dove.html
+- `game-icons/lorc/hound.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/hound.html
+- `game-icons/skoll/talk.svg` — skoll, CC-BY-3.0, https://game-icons.net/1x1/skoll/talk.html
+- `game-icons/lorc/rainbow-star.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/rainbow-star.html
+- `game-icons/lorc/fluffy-cloud.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/fluffy-cloud.html
+- `game-icons/lorc/frozen-orb.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/frozen-orb.html
+- `game-icons/lorc/spiral-bottle.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/spiral-bottle.html
+- `game-icons/lorc/magnifying-glass.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/magnifying-glass.html
+- `game-icons/delapouite/health-potion.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/health-potion.html
+- `game-icons/delapouite/oak-leaf.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/oak-leaf.html
+- `game-icons/lorc/conversation.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/conversation.html
+- `game-icons/delapouite/harp.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/harp.html
+- `game-icons/delapouite/two-coins.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/two-coins.html
+- `game-icons/lorc/campfire.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/campfire.html
+- `game-icons/delapouite/star-altar.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/star-altar.html
+- `game-icons/lorc/snowing.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/snowing.html
+- `game-icons/delapouite/holy-water.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/holy-water.html
+- `game-icons/delapouite/deer-track.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/deer-track.html
+- `game-icons/lorc/relic-blade.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/relic-blade.html
+- `game-icons/lorc/crystal-bars.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crystal-bars.html
+- `game-icons/delapouite/clothes.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/clothes.html
+- `game-icons/lorc/heavy-rain.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/heavy-rain.html
+- `game-icons/lorc/crystal-growth.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/crystal-growth.html
+- `game-icons/delapouite/tiger.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/tiger.html
+- `game-icons/caro-asercion/deer.svg` — caro-asercion, CC-BY-3.0, https://game-icons.net/1x1/caro-asercion/deer.html
+- `game-icons/delapouite/flamethrower.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/flamethrower.html
+- `game-icons/delapouite/secret-door.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/secret-door.html
+- `game-icons/lorc/wooden-door.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wooden-door.html
+- `game-icons/delapouite/convergence-target.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/convergence-target.html
+- `game-icons/delapouite/musical-notes.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/musical-notes.html
+- `game-icons/delapouite/high-kick.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/high-kick.html
+- `game-icons/lorc/boot-kick.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/boot-kick.html
+- `game-icons/delapouite/tiger-head.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/tiger-head.html
+- `game-icons/lorc/lightning-shield.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/lightning-shield.html
+- `game-icons/lorc/envelope.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/envelope.html
+- `game-icons/lorc/time-trap.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/time-trap.html
+- `game-icons/delapouite/backward-time.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/backward-time.html
+- `game-icons/delapouite/star-gate.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/star-gate.html
+- `game-icons/lorc/shouting.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/shouting.html
+- `game-icons/delapouite/stone-wall.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/stone-wall.html
+- `game-icons/delapouite/brick-wall.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/brick-wall.html
+- `game-icons/lorc/despair.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/despair.html
+- `game-icons/lorc/wind-slap.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/wind-slap.html
+- `game-icons/lorc/stopwatch.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/stopwatch.html
+- `game-icons/lorc/jeweled-chalice.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/jeweled-chalice.html
+- `game-icons/lorc/compass.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/compass.html
+- `game-icons/lorc/orb-direction.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/orb-direction.html
+- `game-icons/delapouite/floating-platforms.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/floating-platforms.html
+
+## M3 additional curated icons
+
+- `game-icons/lorc/rose.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/rose.html
+- `game-icons/delapouite/moon-orbit.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/moon-orbit.html
+- `game-icons/delapouite/laurels-trophy.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/laurels-trophy.html
+- `game-icons/lorc/tentacle-heart.svg` — lorc, CC-BY-3.0, https://game-icons.net/1x1/lorc/tentacle-heart.html
+- `game-icons/delapouite/tree-door.svg` — delapouite, CC-BY-3.0, https://game-icons.net/1x1/delapouite/tree-door.html
